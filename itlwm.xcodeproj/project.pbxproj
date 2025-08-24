@@ -4044,6 +4044,7 @@
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				F8B211082A2EC2680043ECBD /* Debug */,
+
 				F8B211092A2EC2680043ECBD /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
